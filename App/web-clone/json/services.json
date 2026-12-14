@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "social",
+      "name": {
+        "ko": "SNS",
+        "en": "Social"
+      },
+      "order": 10
+    },
+    {
+      "id": "video",
+      "name": {
+        "ko": "동영상",
+        "en": "Video"
+      },
+      "order": 20
+    },
+    {
+      "id": "portal",
+      "name": {
+        "ko": "포털",
+        "en": "Portals"
+      },
+      "order": 30
+    },
+    {
+      "id": "ai",
+      "name": {
+        "ko": "AI",
+        "en": "AI"
+      },
+      "order": 40
+    }
+  ],
+  "services": [
+    {
+      "id": "facebook",
+      "name": {
+        "ko": "페이스북",
+        "en": "Facebook"
+      },
+      "category": "social",
+      "keywords": [
+        "facebook",
+        "페북"
+      ],
+      "order": 10,
+      "icon": {
+        "path": "images/facebook.png",
+        "sha256": "a45089650d514921bef3dcccb778757ff39d019465658d8ca068c8485079447d",
+        "bytes": 9591,
+        "size": 256,
+        "sourceSHA256": "732a151d7754325188bcd70b56475b6c88deccf2fd40c5d4982f00081539ad0c"
+      }
+    },
+    {
+      "id": "threads",
+      "name": {
+        "ko": "쓰레드",
+        "en": "Threads"
+      },
+      "category": "social",
+      "keywords": [
+        "threads",
+        "스레드"
+      ],
+      "order": 20,
+      "icon": {
+        "path": "images/threads.png",
+        "sha256": "74e9af4145768534a64da2bd9dfc7a1e30573384d5f7777ff820d9c6bf324283",
+        "bytes": 12769,
+        "size": 256,
+        "sourceSHA256": "ab2f113c7a4e31ce6541723ca84b0fd9d15d9ebefe37a381aa6f794cafc9de6e"
+      }
+    },
+    {
+      "id": "instagram",
+      "name": {
+        "ko": "인스타그램",
+        "en": "Instagram"
+      },
+      "category": "social",
+      "keywords": [
+        "instagram",
+        "인스타"
+      ],
+      "order": 30,
+      "icon": {
+        "path": "images/instagram.png",
+        "sha256": "64f25c1418bbc9e30b0e016936d362db1eb5d23a68677a729638261324172a1b",
+        "bytes": 48579,
+        "size": 256,
+        "sourceSHA256": "9061a0ab3d22c72ff59756bb7b49da075692256ccb6fba5263b09c54b75b10f0"
+      }
+    },
+    {
+      "id": "youtube",
+      "name": {
+        "ko": "유튜브",
+        "en": "YouTube"
+      },
+      "category": "video",
+      "keywords": [
+        "youtube"
+      ],
+      "order": 40,
+      "icon": {
+        "path": "images/youtube.png",
+        "sha256": "ea06670c0845c43a0813c2c863b35547f255e4ddd70c69bf580c11c8657a3cfd",
+        "bytes": 10601,
+        "size": 256,
+        "sourceSHA256": "03f1055962f607406ba7349c270b1a685a9f56f90d1c060467a02121edf6fca2"
+      }
+    },
+    {
+      "id": "google",
+      "name": {
+        "ko": "Google",
+        "en": "Google"
+      },
+      "category": "portal",
+      "keywords": [
+        "구글"
+      ],
+      "order": 50,
+      "icon": {
+        "path": "images/google.png",
+        "sha256": "6bf608ffcbdd5f814b822a48bcb5ae516981721e16ae4e5414c473dda42f51c3",
+        "bytes": 22611,
+        "size": 256,
+        "sourceSHA256": "889e58ad92644857145b05dde2452309e5cbd7f0e665ed3488da64dc0e1a7294"
+      }
+    },
+    {
+      "id": "chatgpt",
+      "name": {
+        "ko": "ChatGPT",
+        "en": "ChatGPT"
+      },
+      "category": "ai",
+      "keywords": [
+        "챗지피티",
+        "OpenAI"
+      ],
+      "order": 60,
+      "icon": {
+        "path": "images/chatgpt.png",
+        "sha256": "54468e39ab48ebccb2686f4fbe499916116bc8ee8e27a0d7e1133bfdf050e416",
+        "bytes": 16611,
+        "size": 256,
+        "sourceSHA256": "4e2fd1df4ed6e215262bdfff54c272c83176ba8bf58e0392b2123d6acb762d14"
+      }
+    },
+    {
+      "id": "claude",
+      "name": {
+        "ko": "Claude",
+        "en": "Claude"
+      },
+      "category": "ai",
+      "keywords": [
+        "클로드"
+      ],
+      "order": 70,
+      "icon": {
+        "path": "images/claude.png",
+        "sha256": "545380af2a19d24ebb9caf49a9504ad636a92c8dd5e7edc75414a699513b720f",
+        "bytes": 32296,
+        "size": 256,
+        "sourceSHA256": "f06c8dd977118107909fd81a376fed319f134df8674bfc329b9dd7a4d8b01098"
+      }
+    }
+  ]
+}
